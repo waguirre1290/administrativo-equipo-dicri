@@ -1,0 +1,311 @@
+.exp-page {
+  padding: 24px 28px;
+  color: #111827;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+.exp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.exp-header h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.exp-subtitle {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.exp-header-meta {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.exp-pill,
+.exp-role-pill {
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+  color: #374151;
+}
+
+.exp-role-pill {
+  background: #eef2ff;
+  border-color: #c7d2fe;
+  color: #3730a3;
+}
+
+/* Layout grid */
+.exp-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 320px) minmax(0, 1.8fr);
+  gap: 18px;
+}
+
+@media (max-width: 900px) {
+  .exp-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Cards */
+.exp-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px 18px;
+  box-shadow: 0 10px 15px -10px rgba(15, 23, 42, 0.25);
+}
+
+.exp-card-form h3,
+.exp-card-table h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.exp-card-text {
+  margin: 0 0 12px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.exp-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+/* Formulario */
+.exp-form {
+  margin-top: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.exp-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.exp-field label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #4b5563;
+}
+
+.exp-field input,
+.exp-field textarea {
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  padding: 7px 10px;
+  font-size: 13px;
+  outline: none;
+}
+
+.exp-field input:focus,
+.exp-field textarea:focus {
+  border-color: #111827;
+}
+
+.exp-btn-primary {
+  align-self: flex-start;
+  margin-top: 4px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: none;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  background: #111827;
+  color: #f9fafb;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.exp-btn-primary:hover:not(:disabled) {
+  background: #020617;
+  transform: translateY(-1px);
+}
+
+.exp-btn-primary:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+/* Alertas e info */
+.exp-alert {
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.exp-alert-error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+}
+
+.exp-info {
+  font-size: 13px;
+  color: #6b7280;
+  margin-top: 6px;
+}
+
+/* Tabla */
+.exp-table-wrapper {
+  margin-top: 8px;
+  width: 100%;
+  overflow-x: auto;
+}
+
+.exp-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.exp-table thead {
+  background: #f9fafb;
+}
+
+.exp-table th,
+.exp-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+.exp-table th {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #6b7280;
+}
+
+.exp-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+.exp-col-code {
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.exp-col-desc {
+  max-width: 260px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.exp-col-actions {
+  text-align: right;
+}
+
+/* Chip de estado */
+.exp-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.exp-chip-APROBADO {
+  background: #ecfdf3;
+  color: #166534;
+}
+
+.exp-chip-RECHAZADO {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.exp-chip-EN_REVISION {
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.exp-chip-REGISTRADO {
+  background: #fefce8;
+  color: #92400e;
+}
+
+/* Botón "Ver detalle" */
+.exp-link-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  color: #111827;
+  transition: background 0.15s ease, transform 0.1s ease, box-shadow 0.15s;
+}
+
+.exp-link-btn:hover {
+  background: #111827;
+  color: #f9fafb;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 10px -6px rgba(15, 23, 42, 0.4);
+}
+/* Botón regresar hacia atrás */
+.exp-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #111827;
+  border: 1px solid #e5e7eb;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.15s ease;
+  box-shadow: 0 3px 6px -4px rgba(0, 0, 0, 0.15);
+}
+
+.exp-back-btn:hover {
+  background: #111827;
+  color: #f9fafb;
+  border-color: #111827;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 10px -4px rgba(0, 0, 0, 0.25);
+}
+
+.exp-back-btn:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+/* Cuando NO hay formulario → tabla a todo el ancho */
+.exp-grid.exp-grid-full {
+  grid-template-columns: 1fr !important;
+}
+
+/* Asegurar que la tarjeta de tabla tome todo el ancho */
+.exp-grid.exp-grid-full .exp-card-table {
+  width: 100%;
+}

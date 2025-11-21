@@ -1,0 +1,36 @@
+services:
+  database:
+    image: mcr.microsoft.com/mssql/server:2019-latest
+    container_name: dicri_sql
+    environment:
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=DICRI2024*
+    ports:
+      - "1433:1433"
+    restart: unless-stopped
+
+  backend:
+    build: ./administrativo_backend-equipo-dicri
+    container_name: dicri_backend
+    environment:
+      - DB_SERVER=dicri_sql
+      - DB_PORT=1433
+      - DB_USER=sa
+      - DB_PASSWORD=DICRI2024*
+      - DB_NAME=DICRI_ADMIN
+      - JWT_SECRET=super_secret_jwt
+      - JWT_EXPIRES_IN=8h
+    ports:
+      - "4000:4000"
+    depends_on:
+      - database
+    restart: unless-stopped
+
+  frontend:
+    build: ./administrativo_frontend-equipo-dicri
+    container_name: dicri_frontend
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    restart: unless-stopped

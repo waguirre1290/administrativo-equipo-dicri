@@ -1,0 +1,251 @@
+.reportes-page {
+  padding: 24px 28px;
+  color: #111827;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.reportes-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.reportes-header h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.reportes-subtitle {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.reportes-pill {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+}
+
+/* Card base */
+.reportes-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px 18px;
+  box-shadow: 0 10px 15px -10px rgba(15, 23, 42, 0.3);
+  margin-bottom: 18px;
+}
+
+/* Filtros */
+.filtros-card {
+  margin-bottom: 24px;
+}
+
+.filtros-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 16px;
+}
+
+.filtro-item {
+  display: flex;
+  flex-direction: column;
+  min-width: 170px;
+}
+
+.filtro-item label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #4b5563;
+  margin-bottom: 4px;
+}
+
+.filtro-item input,
+.filtro-item select {
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 13px;
+  outline: none;
+}
+
+.filtro-item input:focus,
+.filtro-item select:focus {
+  border-color: #111827;
+}
+
+.filtro-actions {
+  margin-left: auto;
+}
+
+.filtro-actions button {
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: none;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  background: #111827;
+  color: #f9fafb;
+  transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.filtro-actions button:hover:not(:disabled) {
+  background: #020617;
+  transform: translateY(-1px);
+}
+
+.filtro-actions button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.filtros-resumen {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filtros-tag {
+  font-size: 12px;
+  background: #f3f4f6;
+  border-radius: 999px;
+  padding: 4px 10px;
+  color: #4b5563;
+}
+
+/* Alertas */
+.reportes-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.reportes-alert-error {
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
+
+.reportes-alert-error span {
+  font-weight: 700;
+  margin-top: 1px;
+}
+
+/* Grid contenido */
+.reportes-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 280px) minmax(0, 1.5fr);
+  gap: 18px;
+}
+
+@media (max-width: 900px) {
+  .reportes-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Tablas */
+.reportes-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.reportes-table thead {
+  background: #f9fafb;
+}
+
+.reportes-table th,
+.reportes-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+.reportes-table th {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #6b7280;
+}
+
+.reportes-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.col-descripcion {
+  max-width: 260px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Estado chip */
+.estado-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.estado-chip.estado-APROBADO {
+  background: #ecfdf3;
+  color: #166534;
+}
+
+.estado-chip.estado-RECHAZADO {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.estado-chip.estado-EN_REVISION {
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+
+.estado-chip.estado-REGISTRADO {
+  background: #fefce8;
+  color: #92400e;
+}
+
+/* Card detalle */
+.card-header-inline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.badge-count {
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: #3730a3;
+}
+
+.empty-text {
+  font-size: 13px;
+  color: #6b7280;
+}

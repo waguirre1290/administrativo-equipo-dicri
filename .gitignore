@@ -1,0 +1,27 @@
+# Node modules
+node_modules/
+dist/
+build/
+
+# Environment
+.env
+
+# Docker SQL Server (evita archivos de 400 MB)
+infra/sqlserver/data/
+infra/sqlserver/data/log/
+infra/sqlserver/data/*.mdf
+infra/sqlserver/data/*.ldf
+infra/sqlserver/data/*.ndf
+infra/sqlserver/data/**/*.gdmp
+
+# Docker volumes
+**/docker-data/
+**/data/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db

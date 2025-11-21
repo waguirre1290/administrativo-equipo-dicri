@@ -1,0 +1,12 @@
+IF DB_ID('DICRI_ADMIN') IS NULL
+BEGIN
+    CREATE DATABASE DICRI_ADMIN;
+END
+GO
+
+USE DICRI_ADMIN;
+GO
+
+-- Aquí van tus CREATE TABLE, etc.
+-- Ejemplo:
+-- CREATE TABLE Usuarios ( ... );
